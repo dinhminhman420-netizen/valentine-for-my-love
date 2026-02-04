@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Be My Valentine 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+  <h1>Be My Valentine 💘</h1>
+<p class="subtitle">A little question from my heart 💖</p>
+
+
+    <img
+      class="bear"
+      src="https://media.tenor.com/8G4nJ8V0X3AAAAAC/bear-love.gif"
+      alt="cute bear"
+    />
+
+  <div class="decor-icons">
+  <span>💗</span>
+  <span>✨</span>
+  <span>🧸</span>
+  <span>✨</span>
+  <span>💗</span>
+</div>
+
+<p class="question">Will you be my Valentine?</p>
+
+
+    <div class="buttons">
+      <button class="yes-button" type="button" onclick="handleYesClick()">Yes</button>
+      <button class="no-button" type="button" onclick="handleNoClick()">No</button>
+    </div>
+
+   <p class="note" id="note">
+  If you say no I will be really sad… 🥺<br>
+  <span class="whisper">But if you say yes… I’ll smile all day 💕</span>
+</p>
+
+
+  <!-- Popup (Yes -> show this; click button -> go love.html) -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box">
+      <div class="modal-emoji">🧸💖</div>
+      <h2 class="modal-title">Yayyyy!!</h2>
+      <p class="modal-text">You just made my day ✨</p>
+      <button class="modal-btn" type="button" onclick="goToLovePage()">
+        Go to my love letter 💌
+      </button>
+      <button class="modal-btn secondary" type="button" onclick="closeModal()">
+        Stay here 🥺
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

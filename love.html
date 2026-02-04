@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>I Love You 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>I Love Youuu 💖</h1>
+
+    <img
+      class="bear"
+      src="https://media.tenor.com/3fKQ9l2Zr0gAAAAC/bear-hug.gif"
+      alt="bear hug"
+    />
+
+    <p class="question">
+      Thank you for being my Valentine 🥰<br/>
+      You’re my favorite person ✨
+    </p>
+
+    <div class="buttons">
+      <button class="yes-button" type="button" onclick="window.location.href='index.html'">
+        Back 💞
+      </button>
+    </div>
+
+    <p class="note">Made with love 💖 by MĐinh for Ttws ✨🧸</p>
+
+  </main>
+
+  <script>
+    // Hearts on love page too
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.textContent = Math.random() > 0.5 ? "💖" : "💗";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (18 + Math.random() * 18) + "px";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 4000);
+    }
+    setInterval(createHeart, 650);
+  </script>
+</body>
+</html>
